@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atomworkbench"
+version = "1.1.4"
+description = "Offline site-resolved atom statistics and scan fits"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.9","Pillow>=9","matplotlib>=3.5"]
+
+[project.optional-dependencies]
+gui = ["PyQt6>=6.4","pyqtgraph>=0.13.1"]
+
+[project.gui-scripts]
+atomworkbench = "atomworkbench.gui:main"
+
+[tool.setuptools]
+packages = ["atomworkbench"]
