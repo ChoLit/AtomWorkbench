@@ -1,5 +1,7 @@
 # AtomWorkbench
 
+**[中文使用说明 · 快速开始与界面图解](docs/USAGE.md)**
+
 分析 PyBSI 实验目录，查看逐点占据、帧间存活、重排列、扫描曲线和拟合结果。Python 与 MATLAB 可分别运行。
 
 ## Python
